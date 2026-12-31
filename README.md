@@ -65,6 +65,16 @@ Most of my production code belongs to clients and employers, so it lives in priv
 
 ## Code you can read
 
-- [**TaskFlow**](https://github.com/yosrekh/taskflow): Arabic-first project and task management in PHP and MySQL, with a Kanban board, comments, and migrations.
+<a href="https://github.com/yosrekh/taskflow"><img src="https://raw.githubusercontent.com/yosrekh/taskflow/HEAD/docs/banner.svg" alt="TaskFlow" width="100%"></a>
+
+Arabic-first project and task management: Kanban, phases, comments, a migration engine, and nightly backups. PHP and MySQL. [Read the code](https://github.com/yosrekh/taskflow).
+
+<a href="https://github.com/yosrekh/jobnest"><img src="https://raw.githubusercontent.com/yosrekh/jobnest/HEAD/docs/banner.svg" alt="JobNest" width="100%"></a>
+
+Hybrid job recommendation API: TF-IDF plus Random Forest and Gradient Boosting, served with FastAPI. Python. [Read the code](https://github.com/yosrekh/jobnest).
+
+<a href="https://github.com/yosrekh/Saudi-jobs-outreach"><img src="https://raw.githubusercontent.com/yosrekh/Saudi-jobs-outreach/HEAD/docs/banner.svg" alt="Saudi Jobs Outreach" width="100%"></a>
+
+Researches each company and drafts a specific application email, with human review before sending. Python and Groq. [Read the code](https://github.com/yosrekh/Saudi-jobs-outreach).
 
 <p align="center"><sub>Want to talk through the architecture of any of these? Reach me through <a href="https://youssry.com/#contact">youssry.com</a>.</sub></p>
